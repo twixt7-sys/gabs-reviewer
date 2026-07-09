@@ -1,0 +1,122 @@
+{
+  "id": "sodium",
+  "title": "Sodium Imbalances",
+  "subtitle": "Hyponatremia · Hypernatremia · SIADH",
+  "objectives": [
+    "State Na normal range and functions",
+    "Classify hyponatremia types and manage safely",
+    "Recognize hypernatremia causes, S/Sx, and treatment"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Sodium Overview",
+      "body": "Normal: 135–145 mEq/L. Maintains ECF osmolality; attracts fluid and preserves ECF volume/distribution; transmits nerve and muscle impulses. Low Na → water into cells (swell). High Na → water out of cells (shrink). SIADH: serum Na can be < 100 mEq/L. ADH also called AVP. SIADH risk: older adults, AIDS, mechanical ventilation, SSRIs (e.g., Prozac)."
+    },
+    {
+      "type": "cards",
+      "title": "Hyponatremia (< 135 mEq/L)",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "Loss of Na and/or water gain. Acute (fluid overload/surgical) or chronic (community). Exercise-associated: petite women. Cerebral changes common; acute has higher mortality."
+        },
+        {
+          "term": "Hypovolemic",
+          "def": "Both Na & water ↓ in ECF (Na loss greater). Causes: vomiting, diarrhea, sweating, burn, wound drainage, diuretics."
+        },
+        {
+          "term": "Hypervolemic",
+          "def": "Water gain > Na; edema. Causes: liver/heart failure, nephrotic syndrome, hypotonic IV excess, hyperaldosteronism."
+        },
+        {
+          "term": "Isovolemic",
+          "def": "Too much water; may not show FVE; total body Na stable. Causes: renal failure, hypothyroidism, glucocorticoid deficiency."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Hyponatremia S/Sx & Labs",
+      "items": [
+        "Poor turgor, dry mucosa, ↓ saliva, orthostatic hypotension, nausea, abdominal cramping",
+        "Neuro: lethargy, confusion, seizure, twitching, ↑ ICP (cerebral edema)",
+        "Labs: Na < 135; osmolality < 275; urine SG < 1.010; CBC may show Hct/protein changes"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hyponatremia Management",
+      "items": [
+        {
+          "term": "Key rule",
+          "def": "Do not ↑ serum Na by more than 12 mEq/L in 24 hrs (neurologic damage)."
+        },
+        {
+          "term": "Hypervolemic/Isovolemic",
+          "def": "Fluid restriction; oral Na supplements if able."
+        },
+        {
+          "term": "Severe",
+          "def": "Small volumes of 3% or 5% saline — extremely dangerous if fast. 1 L 3% ≈ 513 mEq Na; 5% ≈ 855 mEq. 1 L PNSS ≈ 154 mEq."
+        },
+        {
+          "term": "Drugs",
+          "def": "Conivaptan IV (Vaprisol) — CI in seizure/delirium/coma. Tolvaptan (Samsca) — hypervolemic/euvolemic; not for home Rx (needs neuro monitoring)."
+        },
+        {
+          "term": "Nursing",
+          "def": "I&O, daily weight, restrict water, neuro checks, safety, seizure precautions, report ↓ sensorium."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypernatremia (> 145 mEq/L)",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "Excess Na or more water lost than Na. Can occur with FVD or FVE."
+        },
+        {
+          "term": "Common causes",
+          "def": "Fluid deprivation; hypertonic enteral feeds without water; watery diarrhea; DI. Less common: heatstroke, seawater drowning, dialysis machine malfunction."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Thirst, low-grade fever, flushed skin, dry MM, oliguria, orthostatic hypotension, lethargy, weakness → seizure/coma."
+        },
+        {
+          "term": "Labs",
+          "def": "Na > 145; osmolality > 295–300; ↑ urine osmolality & SG (conserve water)."
+        },
+        {
+          "term": "Management",
+          "def": "Treat cause; gradual fluids over 48 hrs (hypotonic electrolyte or isotonic non-saline: LR/D5W/0.3% NaCl). D5W when water needed without Na. Diuretics (furosemide). Nursing: strict I&O, Na restriction, oral hygiene, safety, skin/MM care."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Max Na correction / 24h?",
+      "a": "≤ 12 mEq/L"
+    },
+    {
+      "q": "Hyponatremia neuro risk?",
+      "a": "Cerebral edema / seizures"
+    },
+    {
+      "q": "3% NaCl Na content per L?",
+      "a": "~513 mEq"
+    },
+    {
+      "q": "Hypernatremia thirst?",
+      "a": "Classic early sign"
+    },
+    {
+      "q": "SIADH Na can fall below?",
+      "a": "100 mEq/L"
+    }
+  ]
+}

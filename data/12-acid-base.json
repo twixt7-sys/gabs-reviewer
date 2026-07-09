@@ -1,0 +1,244 @@
+{
+  "id": "acid-base",
+  "title": "Acid–Base Balance",
+  "subtitle": "Buffers · 4 Imbalances · ABG Steps · Compensation",
+  "objectives": [
+    "Explain chemical, respiratory, and renal buffers and timing",
+    "Differentiate the four acid–base imbalances",
+    "Interpret ABGs including compensation and hypoxemia"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "pH & Definitions",
+      "body": "Normal pH 7.35–7.45 (mean 7.4). Slightly alkaline 7.41–7.45; slightly acidic 7.35–7.39. Plasma pH indicates H⁺; inversely proportional to [H⁺]. Acids = H⁺ donors; bases = H⁺ acceptors. pCO₂ = partial pressure of CO₂; HCO₃⁻ = bicarbonate (metabolic byproduct). Homeostasis via chemical, kidney, and lung buffers."
+    },
+    {
+      "type": "cards",
+      "title": "Buffer Systems & Timing",
+      "items": [
+        {
+          "term": "Chemical buffers",
+          "def": "Seconds. Bind H⁺ to minimize pH change. Carbonic–bicarbonate (major ECF; 20 HCO₃ : 1 carbonic acid); phosphates (ICF); proteins (ECF & ICF)."
+        },
+        {
+          "term": "Respiratory",
+          "def": "Minutes; good by ~2h; complete ~12–14h. Eliminates/retains CO₂. ↑ RR/depth blows off CO₂; ↓ RR retains CO₂. COPD: chronic high CO₂ — O₂ usually 2 L/min (don't erase hypoxic drive)."
+        },
+        {
+          "term": "Renal",
+          "def": "Hours; complete 5–7 days. Regenerate/reabsorb HCO₃. Acidosis: excrete H⁺, reabsorb HCO₃. Alkalosis: retain H⁺, excrete HCO₃. NaHCO₃ for kidney failure/ESRD."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Volatile vs Nonvolatile",
+      "columns": [
+        {
+          "heading": "Volatile",
+          "points": [
+            "Eliminated as gas",
+            "e.g., carbonic acid / CO₂"
+          ]
+        },
+        {
+          "heading": "Nonvolatile",
+          "points": [
+            "Excreted in urine",
+            "Lactic, HCl, phosphoric, sulfuric acids"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "viz-abg",
+      "title": "ABG Quick Map"
+    },
+    {
+      "type": "cards",
+      "title": "Respiratory Acidosis (Carbonic Acid Excess)",
+      "items": [
+        {
+          "term": "ABG",
+          "def": "pH ≤ 7.35; PaCO₂ > 45; HCO₃ normal or ↑ if compensating."
+        },
+        {
+          "term": "Causes",
+          "def": "Pulmonary edema, pneumonia, COPD, aspiration, pneumothorax, obesity hypoventilation; respiratory center depression (narcotics, head injury); inadequate mechanical ventilation (hypercapnia)."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Hypercapnia: ↑ PR/RR/BP, confusion, fullness of head, ↓ LOC; headache (pCO₂ > 60 — cerebral vasodilation); warm flushed skin; hyperkalemia shift; fine flapping tremors; ↓ reflexes; rapid shallow respirations."
+        },
+        {
+          "term": "Management",
+          "def": "ABG, CXR, electrolytes; bronchodilators; O₂; treat hyperK. Nursing: patent airway, VS, neuro, I&O, ABG trends, C&DB."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Metabolic Acidosis (Base Bicarb Deficit)",
+      "items": [
+        {
+          "term": "ABG",
+          "def": "pH < 7.35; HCO₃ < 22; PaCO₂ normal or ↓ compensating."
+        },
+        {
+          "term": "Causes",
+          "def": "DKA; renal insufficiency; severe diarrhea ('ass' = acidosis). Prolonged vomiting more often alkalosis."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Weakness, malaise, anorexia N/V abd pain, ↓ LOC; Kussmaul respirations (first clue); ↓ CO/BP if pH < 7; warm dry skin; ↓ tone/reflexes."
+        },
+        {
+          "term": "Management",
+          "def": "ABG; K (often hyperK); rapid insulin for DKA; IV NaHCO₃ if bicarb loss; fluids; treat hypoCa in chronic; dialysis. Nursing: VS, neuro, cardiac output, FVD risk."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Respiratory Alkalosis (Carbonic Acid Deficit)",
+      "items": [
+        {
+          "term": "ABG",
+          "def": "pH > 7.45; PaCO₂ < 35; HCO₃ normal or ↓ if compensating (< 22)."
+        },
+        {
+          "term": "Mechanism",
+          "def": "Loss of CO₂ (acid) via hyperventilation — most common cause of acute respiratory alkalosis. Also severe anemia/acute hypoxia driving deep rapid breathing."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Lightheadedness (cerebral vasoconstriction); tinnitus; ↓ LOC; numbness/tingling & tetany (↓ ionized Ca); hyperactive reflexes; tachycardia/dysrhythmias (also hypoK/hypoCa); confusion/syncope."
+        },
+        {
+          "term": "Compensation",
+          "def": "Buffers shift acid ICF→blood; kidneys ↑ HCO₃ excretion, ↓ H⁺ secretion (slower but effective)."
+        },
+        {
+          "term": "Management",
+          "def": "Eliminate cause; anxiolytics/sedatives carefully; O₂ for hypoxemia; rebreath CO₂ (paper bag/cupped hands) with slow breathing if appropriate; ABG confirmatory; ECG for arrhythmias. Nursing: allay anxiety, calm environment, monitor VS/ABG/ECG."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Metabolic Alkalosis (Base Bicarb Excess)",
+      "items": [
+        {
+          "term": "ABG pattern",
+          "def": "↑ pH; ↑ HCO₃; PaCO₂ normal or ↑ compensating."
+        },
+        {
+          "term": "Causes",
+          "def": "Diuretic therapy (H⁺/K⁺ loss); ingestion of NaHCO₃; aldosterone excess; prolonged steroids; prolonged gastric suctioning/vomiting (HCl loss); massive whole-blood transfusion; Cushing’s (Na/Cl retention, urinary K/H loss)."
+        },
+        {
+          "term": "Related findings",
+          "def": "Often hypokalemia; may see hypocalcemia-related neuromuscular signs; compensatory hypoventilation."
+        },
+        {
+          "term": "Management",
+          "def": "Treat cause; antiemetics (dexamethasone, metoclopramide); acetazolamide (Diamox) to ↑ renal HCO₃ excretion; monitor VS, LOC, I&O; O₂ if hypoxemic."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "ABG Practice Interpretations (Lecture)",
+      "headers": [
+        "pH",
+        "CO₂",
+        "HCO₃",
+        "PO₂",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "7.26",
+          "53",
+          "24",
+          "50",
+          "Uncompensated respiratory acidosis + moderate hypoxemia"
+        ],
+        [
+          "7.52",
+          "29",
+          "23",
+          "100",
+          "Uncompensated respiratory alkalosis; no hypoxemia"
+        ],
+        [
+          "7.18",
+          "44",
+          "20",
+          "92",
+          "Uncompensated metabolic acidosis; no hypoxemia"
+        ],
+        [
+          "7.48",
+          "33",
+          "21",
+          "100",
+          "Partially compensated respiratory alkalosis"
+        ],
+        [
+          "7.41",
+          "47",
+          "28",
+          "79",
+          "Fully compensated respiratory acidosis (or fully compensated metabolic alkalosis) + mild hypoxemia"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "COPD case tip",
+      "body": "69 y/o COPD + acute infection: antibiotics, O₂ 2 L/min, bronchodilator, deep breathing, CPT for secretions — avoid excess O₂ that removes drive to breathe."
+    },
+    {
+      "type": "numbered",
+      "title": "Steps to ABG Analysis",
+      "items": [
+        "Look at pH — acid (<7.35) or alkaline (>7.45) or normal",
+        "Look at PaCO₂ — respiratory component (opposite direction to pH in respiratory disorders)",
+        "Look at HCO₃ — metabolic component (same direction as pH in metabolic disorders)",
+        "Determine which matches the pH (primary disorder)",
+        "Check if the other is moving to compensate",
+        "Assess PaO₂ / hypoxemia severity",
+        "Match with clinical picture"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Normal pH / PaCO₂ / HCO₃?",
+      "a": "7.35–7.45; 35–45 mmHg; 22–26 mEq/L"
+    },
+    {
+      "q": "Fastest buffer?",
+      "a": "Chemical (seconds)"
+    },
+    {
+      "q": "Kussmaul = clue for?",
+      "a": "Metabolic acidosis"
+    },
+    {
+      "q": "Diarrhea tends toward?",
+      "a": "Metabolic acidosis"
+    },
+    {
+      "q": "Vomiting/NG suction tends toward?",
+      "a": "Metabolic alkalosis"
+    },
+    {
+      "q": "COPD O₂ starting tip?",
+      "a": "~2 L/min"
+    }
+  ]
+}

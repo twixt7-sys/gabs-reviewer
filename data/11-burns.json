@@ -1,0 +1,238 @@
+{
+  "id": "burns",
+  "title": "Burns & Fluid Resuscitation",
+  "subtitle": "Types · Depth · Rule of 9s · Parkland · Burn Phases",
+  "objectives": [
+    "Classify burn types, depth, and severity categories",
+    "Apply Rule of 9s and Parkland/Brooke formulas",
+    "Prioritize resuscitative-phase interventions"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Burns Definition & Goals",
+      "body": "Injury from heat, chemicals, radiation, or electric current causing local/systemic physiologic events. Often preventable (home cooking, appliances). Elderly at greater risk (comorbidities). Four major goals: (1) prevent infection (1st 24h — topical abx); (2) life-saving measures including fluid resuscitation for burn shock (intra→interstitial shift); (3) prevent disability/disfigurement with early specialized care/debridement; (4) rehabilitation via reconstructive surgery and programs."
+    },
+    {
+      "type": "table",
+      "title": "Types of Burn Injury",
+      "headers": [
+        "Type",
+        "Agents",
+        "Priority Treatment"
+      ],
+      "rows": [
+        [
+          "Thermal",
+          "Flame, steam, hot liquids/metals",
+          "Stop-drop-roll; flush cool water; fire dept"
+        ],
+        [
+          "Chemical",
+          "Acids, strong alkalis, organics",
+          "Neutralize/dilute; remove clothing; poison control"
+        ],
+        [
+          "Electrical",
+          "DC, AC, lightning",
+          "Disconnect source; CPR if needed; move to safety; electrical expert"
+        ],
+        [
+          "Radiation",
+          "Solar, X-rays, radioactive agents",
+          "Shield skin; limit exposure; move away; radiation expert"
+        ]
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Fire Extinguishers",
+      "items": [
+        {
+          "term": "CO₂ (black)",
+          "def": "Oil/petrol/gasoline/wood/paper/electricity/flammable liquid/metal; classes B,C,D,E,F"
+        },
+        {
+          "term": "Foam (beige)",
+          "def": "Class A solids; Class D metals"
+        },
+        {
+          "term": "Wet chemicals (yellow)",
+          "def": "Kitchen/wet chemical use"
+        },
+        {
+          "term": "Water (red)",
+          "def": "Class A — paper, wood, flammable solids"
+        },
+        {
+          "term": "Powder (blue)",
+          "def": "May harm breathing; open areas; electricity outside"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Burn Depth",
+      "headers": [
+        "Depth",
+        "Appearance",
+        "Sensation",
+        "Healing"
+      ],
+      "rows": [
+        [
+          "1st° — epidermis",
+          "Dry, no blister; minimal edema; red",
+          "Painful",
+          "2–5 days; peeling; no scarring; may discolor"
+        ],
+        [
+          "2nd° — dermal/partial",
+          "Blister, moist, pink (superficial)",
+          "Painful",
+          "5–21 days no graft (superficial); 21–35 deep"
+        ],
+        [
+          "3rd° — SQ/muscle/bone",
+          "Dry leathery eschar; white/charred/black/dark red",
+          "No pain",
+          "No healing potential; excision & grafting"
+        ]
+      ],
+      "note": "1st/2nd° painful — need IV pain meds. 3rd° reaches muscle — no pain."
+    },
+    {
+      "type": "cards",
+      "title": "Categories of Burn Injury",
+      "items": [
+        {
+          "term": "Mild",
+          "def": "Partial <15% adult TBSA; full <2%. No eyes/ears/nose/hands/face/feet/perineum; no electrical/inhalation; adult <60; no preexisting disease/other injury."
+        },
+        {
+          "term": "Moderate",
+          "def": "Partial 15–25%; full 2–10% + minor criteria."
+        },
+        {
+          "term": "Severe",
+          "def": "Partial >25%; full >10%; burns with other injuries; or other high-risk criteria."
+        }
+      ]
+    },
+    {
+      "type": "viz-rule9",
+      "title": "Rule of Nines (Adult TBSA)"
+    },
+    {
+      "type": "concept",
+      "title": "Fluid Resuscitation",
+      "body": "IV fluids to restore circulating volume during acute capillary permeability — prevent burn shock. Crystalloid isotonic (PNSS, LR) in first 24 hours. Foley for hourly UO to gauge effectiveness; monitor cardiac/respiratory status."
+    },
+    {
+      "type": "cards",
+      "title": "Formulas",
+      "items": [
+        {
+          "term": "Parkland",
+          "def": "4 mL × %TBSA × kg. Give 50% in first 8 hours from burn time, 50% over next 16 hours. Downside: may cause edema."
+        },
+        {
+          "term": "Modified Brooke",
+          "def": "2 mL × kg × %TBSA — same timing pattern, half the Parkland volume."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Worked example (Parkland)",
+      "body": "4 mL × 27% × 52 kg = 5616 mL total. Half = 2808. First 8h: 2808÷8 = 351 mL/hr. Next 16h: 2808÷16 = 176 mL/hr. Larger example: 63% TBSA, 82 kg → 20,664 mL; half 10,332; 8h rate 1,292 mL/hr; 16h rate 646 mL/hr."
+    },
+    {
+      "type": "table",
+      "title": "Stages of Burn Care",
+      "headers": [
+        "Phase",
+        "Duration",
+        "Priorities"
+      ],
+      "rows": [
+        [
+          "Emergent / Immediate Resuscitative",
+          "Onset to completion of fluid resuscitation (~24–36 h post injury)",
+          "First aid; prevent shock; prevent respiratory distress; detect/treat concurrent injury; wound assessment/initial care"
+        ],
+        [
+          "Acute",
+          "Beginning of diuresis to near wound closure (~48–72 h onward)",
+          "Wound care & closure; prevent/treat complications; nutritional support"
+        ],
+        [
+          "Rehabilitative",
+          "Major wound closure → optimal physical/psychosocial adjustment",
+          "Prevent scars/contractures; PT/OT/vocational rehab; cosmetic reconstruction; counseling"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Common Topical Antimicrobial Agents",
+      "headers": [
+        "Agent",
+        "Advantages",
+        "Side effects / notes"
+      ],
+      "rows": [
+        [
+          "Silver sulfadiazine cream",
+          "Broad gram+/gram−; soothing; softens eschar ↑ mobility; slow absorption ↓ nephrotoxicity risk",
+          "Hypersensitivity 5–7%; initial ↓ WBCs"
+        ],
+        [
+          "Mafenide acetate cream",
+          "Broad coverage; rapidly diffuses through eschar; open treatment ↑ mobility",
+          "Painful on application; hypersensitivity 5–7%; acid–base derangements"
+        ],
+        [
+          "Silver nitrate solution",
+          "Broad gram+/gram− coverage",
+          "Hyponatremia, hypokalemia; poor eschar penetration; bulky dressings"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Other Resuscitative-Phase Interventions (lecture themes)",
+      "items": [
+        "Airway first — facial/chest burns risk bronchoconstriction; tertiary/ICU if needed",
+        "Fluid resuscitation with Parkland/Brooke; hourly UO via Foley",
+        "Cardiac and respiratory monitoring throughout resuscitation",
+        "Infection prevention from the first 24 hours (topical antimicrobials)",
+        "Pain control (1st/2nd degree painful — IV analgesics)",
+        "Careful handling/transport to prevent further disability in deep burns"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Parkland formula?",
+      "a": "4 mL × %TBSA × kg"
+    },
+    {
+      "q": "Parkland timing?",
+      "a": "50% in 8h, 50% in next 16h (from burn time)"
+    },
+    {
+      "q": "3rd degree sensation?",
+      "a": "No pain (nerve destruction)"
+    },
+    {
+      "q": "Burn shock shift?",
+      "a": "Intravascular → interstitial"
+    },
+    {
+      "q": "Adult head Rule of 9s?",
+      "a": "9% total (4.5% anterior + 4.5% posterior)"
+    }
+  ]
+}

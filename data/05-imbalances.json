@@ -1,0 +1,291 @@
+{
+  "id": "imbalances",
+  "title": "Fluid Volume Imbalances",
+  "subtitle": "FVD Types · Labs · FVE · ECF/ICF Overload · Nursing Care",
+  "objectives": [
+    "Differentiate iso-/hyper-/hypo-osmolar FVD",
+    "Recognize FVD/FVE signs, labs, and complications",
+    "Apply medical and nursing management for FVD and FVE",
+    "Interpret CVP changes"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Fluid Volume Deficit (FVD)",
+      "body": "Decrease in intravascular, interstitial, and/or ICF. Examples: diarrhea, insufficient intake, failed regulatory mechanisms. May combine with electrolyte or acid–base imbalances. Continued dehydration → hypovolemic shock → death."
+    },
+    {
+      "type": "cards",
+      "title": "Three Types of FVD",
+      "items": [
+        {
+          "term": "1. Isoosmolar FVD",
+          "def": "Most common. Na and water lost in equal amounts."
+        },
+        {
+          "term": "2. Hyperosmolar FVD",
+          "def": "More fluid lost than sodium → serum osmolality more concentrated (> 295 mOsm/kg)."
+        },
+        {
+          "term": "3. Hypoosmolar FVD",
+          "def": "Electrolyte loss > fluid loss (rare)."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Causes of FVD",
+      "items": [
+        "Diarrhea (e.g., 6× watery stools), vomiting, GI suctioning (NGT), interstitial fistula",
+        "Diuretics, renal disorder, endocrine disorder",
+        "Excessive exercise / extreme heat (perspiration)",
+        "Hemorrhage, chronic laxative abuse",
+        "Patient not responsive to thirst"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "FVD Manifestations by System",
+      "columns": [
+        {
+          "heading": "General / CV",
+          "points": [
+            "Weight loss",
+            "Poor skin turgor",
+            "Flat neck veins",
+            "Orthostatic hypotension (↓ 15 mmHg systolic)",
+            "Compensatory: vasoconstriction, ↑ BP attempt, tachycardia, pale cool skin, ↓ UO"
+          ]
+        },
+        {
+          "heading": "Oral / GU / Neuro / Skin",
+          "points": [
+            "Dry lips, sticky mucous membranes, tongue furrows",
+            "↓ UO, ↑ specific gravity",
+            "Anxious, restless, altered mentation; severe → comatose",
+            "Dry, pale, cool skin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "FVD Severity by Weight Loss",
+      "headers": [
+        "Severity",
+        "% Weight Loss"
+      ],
+      "rows": [
+        [
+          "Mild FVD",
+          "2–5%"
+        ],
+        [
+          "Moderate FVD",
+          "6–9%"
+        ],
+        [
+          "Severe FVD",
+          "> 10%"
+        ]
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Laboratory & Diagnostic Tests (FVD)",
+      "items": [
+        {
+          "term": "Serum electrolytes",
+          "def": "K and others may fall; Na may be delayed."
+        },
+        {
+          "term": "Serum osmolality",
+          "def": "FVD → highly concentrated."
+        },
+        {
+          "term": "CBC",
+          "def": "Hct ↑ when concentrated; ↓ Hct = more fluid; ↓ Hgb may = internal bleeding."
+        },
+        {
+          "term": "Urine SG & osmolality",
+          "def": "Concentrated in FVD."
+        },
+        {
+          "term": "CVP",
+          "def": "Catheter at SVC/right atrium for fluid volume status. Normal ~2–6 mmHg or 8–12 mmHg (packaging-dependent; avoid rise to 15). Elevated = overhydration; decreased = hemorrhage, dehydration, fluid shifting, negative pressure breathing."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "CVP Changes",
+      "columns": [
+        {
+          "heading": "Elevated CVP",
+          "points": [
+            "Overhydration / ↑ venous return",
+            "Heart failure → venous congestion",
+            "Positive pressure breathing"
+          ]
+        },
+        {
+          "heading": "Decreased CVP",
+          "points": [
+            "Hypovolemic shock / hemorrhage",
+            "Negative pressure breathing (retractions, SCI)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Medical Management of FVD",
+      "items": [
+        {
+          "term": "Goal",
+          "def": "Correct fluid loss based on acuteness and severity."
+        },
+        {
+          "term": "Oral rehydration",
+          "def": "Safest if tolerated. Adults: min ~1500 mL/day or 30 mL/kg IBW (e.g., 54 kg → 1620 mL). Vomiting → NPO ≥ 2 hrs; don't force fluids. Gradual rehydration in older adults."
+        },
+        {
+          "term": "IV rehydration",
+          "def": "If severe/unable to ingest. Match tonicity: Isotonic FVD→isotonic; Hypertonic FVD→hypotonic; Hypotonic FVD→hypertonic."
+        },
+        {
+          "term": "Monitor complications",
+          "def": "Liver/heart/kidney disease may not tolerate large volumes — avoid fast drip; monitor urine, I&O, CVP, weight, labs."
+        },
+        {
+          "term": "Correct cause",
+          "def": "Antiemetic, antidiarrheal, antibiotics, antipyretics as indicated."
+        }
+      ]
+    },
+    {
+      "type": "numbered",
+      "title": "Nursing Management of FVD",
+      "items": [
+        "Identify risk; initiate orders; treat FVD; monitor therapy effects",
+        "Monitor I&O (severe: q hourly / q4 / q shift)",
+        "Monitor VS and CVP if line present",
+        "Daily weights (early AM, before meals, after void; drain urine bag)",
+        "Capillary refill (bleeding source?)",
+        "Report UO < 30 mL for 2 consecutive hours",
+        "Assess mucous membranes & skin turgor; oral care",
+        "Keep fluids accessible; administer/monitor oral fluids; infusion pumps for flow rate",
+        "Safety for fatigue/dizziness"
+      ]
+    },
+    {
+      "type": "concept",
+      "title": "Excess Fluid Volume (EFV / FVE)",
+      "body": "Both water and sodium retained. Caused by fluid overload or impaired homeostasis. May lead to intravascular hypervolemia and interstitial edema (excess interstitial fluid)."
+    },
+    {
+      "type": "list",
+      "title": "Causes of EFV",
+      "items": [
+        "Heart failure, cirrhosis, renal failure, adrenal disorders",
+        "Corticosteroid administration",
+        "Stress → release of ADH and aldosterone"
+      ]
+    },
+    {
+      "type": "concept",
+      "title": "Pathophysiology Snapshot",
+      "body": "Expanded ECF → ↑ vascular pressure → baroreceptors fire to CNS → SNS inhibited → RAAS declines → vasodilation, ↓ BP, ↓ Na reabsorption, ↑ urine output (compensatory)."
+    },
+    {
+      "type": "list",
+      "title": "FVE Signs & Symptoms",
+      "items": [
+        "Peripheral edema, distended neck veins, dyspnea, tachycardia, hypertension",
+        "Reduced O₂ sat, crackles, weight gain, puffy eyelids, I&O changes"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "ECF vs ICF Overload",
+      "columns": [
+        {
+          "heading": "ECF Overload",
+          "points": [
+            "Edema / hypervolemia / isotonic FVE (Na & water equal)",
+            "Causes: excess Na intake, hypertonic fluids, DI, CHF, cirrhosis, renal failure, Cushing's, hyperaldosteronism",
+            "S/Sx: pitting edema, periorbital edema, SOB, rapid weight gain, tachycardia, HTN"
+          ]
+        },
+        {
+          "heading": "ICF Overload (Water Intoxication)",
+          "points": [
+            "Causes: hypotonic IV (0.45% NS, D5W), free water via enteral tube, SIADH, psychogenic polydipsia",
+            "S/Sx: headache, irritability, confusion, anxiety/muscle weakness/twitching, dyspnea on exertion, ↑ RR, N/V, thirst, ↑ BP, ↓ pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "FVE Diagnostics & Management",
+      "items": [
+        {
+          "term": "Labs",
+          "def": "Electrolytes/osmolality often normal; Hct/Hgb ↓ (hemodilution); creatinine, BUN, LFTs; chest radiograph."
+        },
+        {
+          "term": "Loop diuretics",
+          "def": "Inhibit Na/Cl reabsorption in ascending loop of Henle (e.g., furosemide)."
+        },
+        {
+          "term": "Thiazides",
+          "def": "↓ absorption in distal tubule → excrete Na, Cl, K, water (e.g., chlorothiazide)."
+        },
+        {
+          "term": "K-sparing",
+          "def": "Inhibit Na–K exchange in distal tubule (spironolactone, triamterene)."
+        },
+        {
+          "term": "Other",
+          "def": "Fluid management (KVO); LSLF / Na-restricted diet."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Nursing Management of FVE",
+      "items": [
+        "Assess VS; Fowler's if dyspnea/orthopnea; O₂ as needed",
+        "Daily weights (same time, clothing, scale)",
+        "Scenario (neck veins, 500 mL IV in 1 hr, CHF, low SpO₂): close roller clamp, O₂, call MD; diuretics likely"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Most common FVD type?",
+      "a": "Isoosmolar (equal Na & water loss)"
+    },
+    {
+      "q": "Hyperosmolar FVD osmolality?",
+      "a": "> 295 mOsm/kg"
+    },
+    {
+      "q": "Severe FVD weight loss?",
+      "a": "> 10%"
+    },
+    {
+      "q": "Match IV for hypertonic FVD?",
+      "a": "Hypotonic solution"
+    },
+    {
+      "q": "Water intoxication = ?",
+      "a": "ICF overload"
+    },
+    {
+      "q": "Hct in FVE?",
+      "a": "Decreased (hemodilution)"
+    }
+  ]
+}

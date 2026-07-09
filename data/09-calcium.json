@@ -1,0 +1,171 @@
+{
+  "id": "calcium",
+  "title": "Calcium Imbalances",
+  "subtitle": "Hypocalcemia · Hypercalcemia · PTH · Chvostek & Trousseau",
+  "objectives": [
+    "Describe Ca forms, regulation by PTH/calcitonin, and organ roles",
+    "Recognize hypocalcemia signs including Chvostek/Trousseau",
+    "Manage hypo/hypercalcemia safely (IV calcium, calcitonin, Fosamax)"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Calcium Overview",
+      "body": "Lecture ranges: ~4.5–5.5 mEq/L (also serum tables 8.5–10). 99% in bones/teeth; 1% in serum/soft tissue. Sources: milk, green leafy veggies, legumes. Functions: coagulation; skeletal/heart muscle activation-relaxation-contraction; cellular permeability; nerve impulse transmission."
+    },
+    {
+      "type": "cards",
+      "title": "3 Forms of Calcium in Plasma",
+      "items": [
+        {
+          "term": "45% protein-bound",
+          "def": "Mostly albumin. More albumin = better fluid shifting; less albumin → edema."
+        },
+        {
+          "term": "40% ionized",
+          "def": "Physiologically active; clinically important for neuromuscular transmission."
+        },
+        {
+          "term": "15% complexed",
+          "def": "Bound to phosphate, citrate, carbonate. Absorption needs gastric acidity + Vit D (calcitriol). Excreted mainly feces then urine."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Hormonal Regulation",
+      "columns": [
+        {
+          "heading": "↓ Ca (Hypocalcemia) → PTH",
+          "points": [
+            "Parathyroid releases PTH",
+            "↑ reabsorption GIT & renal tubules",
+            "Releases Ca from bones → plasma",
+            "Organs: GIT, kidneys, bones"
+          ]
+        },
+        {
+          "heading": "↑ Ca (Hypercalcemia) → Calcitonin",
+          "points": [
+            "Inhibits Ca reabsorption GIT/renal",
+            "Returns Ca from plasma → bones/teeth",
+            "Above ~5.5 mEq/L in lecture scale"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypocalcemia (< 4.5 mEq/L lecture)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Inadequate intake; hypoPTH (radical neck/thyroid surgery — 1st 24h); malabsorption; Vit D deficiency; massive BT (citrate) — give Ca gluconate every 3–4 bags; chronic diarrhea; ARF diuretic phase (↑ PO₄ → ↓ Ca); burns; meds (Al antacids, aminoglycosides, caffeine, cisplatin, loops, PPIs)."
+        },
+        {
+          "term": "Path",
+          "def": "↓ ionized Ca → ↑ neuromuscular irritability → spasm. Positive Chvostek & Trousseau."
+        },
+        {
+          "term": "Chvostek",
+          "def": "Facial muscle contraction when tapping facial nerve in front of ear."
+        },
+        {
+          "term": "Trousseau",
+          "def": "Carpal spasm after BP cuff above systolic 2–5 min."
+        },
+        {
+          "term": "Other S/Sx",
+          "def": "Anxiety→seizures; paresthesia/cramps/tremors; diarrhea (chronic); hyperactive reflexes; fractures; brittle nails/dry hair; ↓ CO/arrhythmias; prolonged QT."
+        },
+        {
+          "term": "Labs",
+          "def": "↓ total & ionized Ca; low albumin; prolonged QT (vs shortened in hyperCa). Interpret with albumin & ABG."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypocalcemia Management",
+      "items": [
+        {
+          "term": "Medical",
+          "def": "Diet; oral Ca carbonate or IV Ca chloride/gluconate; Vit D; antacids in CKD."
+        },
+        {
+          "term": "Gluconate vs chloride",
+          "def": "Chloride higher ionized Ca but very irritating/sloughing. Gluconate preferred. Too rapid IV → bradycardia → arrest. Dilute in D5W; slow bolus/infusion pump; cardiac monitor."
+        },
+        {
+          "term": "Dosing tip",
+          "def": "Oral ~1000–1500 mg/day adults in divided doses ≤ 500 mg each for absorption."
+        },
+        {
+          "term": "Nursing",
+          "def": "VS (bradycardia, hypotension); cardiac monitor; Chvostek/Trousseau; seizure precautions; teach: alcohol/caffeine inhibit absorption; smoking ↑ urinary Ca; avoid excess P-containing antacids/laxatives."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypercalcemia (> 5.5 mEq/L lecture)",
+      "items": [
+        {
+          "term": "Danger",
+          "def": "Prolonged/severe most dangerous. Hypercalcemic crisis ~50% mortality untreated. Crisis: Ca ≥ 17 mg/dL (4.3 mmol/L). Emergency drug: calcitonin."
+        },
+        {
+          "term": "Causes",
+          "def": "Hyperparathyroidism (most common); metastatic malignancy; thiazides; ↑ Vit D / alkaline antacids; prolonged immobility."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Muscle weakness; bradycardia; shortened QT; ↓ GI motility (anorexia N/V constipation); stones; thirst/polyuria; bone pain; lethargy→coma→arrest."
+        },
+        {
+          "term": "Labs",
+          "def": "↑ total & ionized Ca; double-antibody PTH (↑ primary hyperPTH; ↓ malignancy); X-rays; shortened QT."
+        },
+        {
+          "term": "Medical",
+          "def": "Treat cause; ECG; IV PNSS (dilutes Ca, ↑ urinary excretion); loop diuretics (furosemide); calcitonin IM/SC (IM preferred — poor SQ perfusion); bisphosphonates/Fosamax (↑ HOB, NPO 30 min after — esophageal irritation)."
+        },
+        {
+          "term": "Nursing",
+          "def": "VS/arrhythmias; mobilize; limit Vit D/Ca; fluids 2.8–3.8 L/day with Na; fiber for constipation."
+        }
+      ]
+    },
+    {
+      "type": "viz-ecg",
+      "title": "ECG: Hypo vs Hypercalcemia",
+      "focus": "calcium"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Chvostek sign?",
+      "a": "Facial twitch when tapping facial nerve"
+    },
+    {
+      "q": "Trousseau sign?",
+      "a": "Carpal spasm with BP cuff above systolic 2–5 min"
+    },
+    {
+      "q": "IV calcium danger?",
+      "a": "Too rapid → bradycardia → cardiac arrest"
+    },
+    {
+      "q": "HyperCa crisis drug?",
+      "a": "Calcitonin"
+    },
+    {
+      "q": "Most common hyperCa cause?",
+      "a": "Hyperparathyroidism"
+    },
+    {
+      "q": "Ca after massive BT?",
+      "a": "Calcium gluconate every 3–4 bags"
+    }
+  ]
+}

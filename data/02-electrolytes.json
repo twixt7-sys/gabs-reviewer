@@ -1,0 +1,395 @@
+{
+  "id": "electrolytes",
+  "title": "Electrolytes & Body Fluid Compartments",
+  "subtitle": "Ions · Distribution · Serum Values · ICF vs ECF",
+  "objectives": [
+    "Define electrolytes, cations, anions, and mEq/L",
+    "List 4 major functions of electrolytes",
+    "Identify major electrolytes per compartment",
+    "Recall serum component normal values",
+    "Describe ICF, ECF, interstitial, intravascular, and transcellular fluid"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "What Are Electrolytes?",
+      "body": "Body fluids contain water molecules and chemical compounds that can remain intact or dissociate into discrete particles. Electrolytes are substances that dissociate in solution to form charged particles called ions. Cations = positively charged; anions = negatively charged. Expressed in milliequivalents per liter (mEq/L)."
+    },
+    {
+      "type": "split",
+      "title": "Ion Charges",
+      "columns": [
+        {
+          "heading": "Cations (+)",
+          "points": [
+            "Positively charged electrolytes",
+            "Examples: Na⁺, K⁺, Ca⁺⁺, Mg⁺⁺"
+          ]
+        },
+        {
+          "heading": "Anions (−)",
+          "points": [
+            "Negatively charged electrolytes",
+            "Examples: Cl⁻, HCO₃⁻, HPO₄²⁻, SO₄²⁻, proteins"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbered",
+      "title": "Four Major Functions of Electrolytes",
+      "items": [
+        "Assisting with regulation of water balance",
+        "Regulating and maintaining acid–base balance",
+        "Contributing to enzyme reactions",
+        "Essential for neuromuscular activity"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Where electrolytes go, water will follow",
+      "body": "Homeostasis = steady internal physical and chemical conditions. Maintain proportion of water and electrolytes or physiological malfunction occurs. Compensatory mechanisms promote balance."
+    },
+    {
+      "type": "table",
+      "title": "Strong / Weak / Non-Electrolytes",
+      "headers": [
+        "Type",
+        "Behavior",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "Strong electrolytes",
+          "Fully dissociate in water",
+          "NaOH, NaCl, HCl"
+        ],
+        [
+          "Weak electrolytes",
+          "Incompletely dissociate",
+          "Water, acetic acid, ammonia"
+        ],
+        [
+          "Non-electrolytes",
+          "Do not dissociate",
+          "Sugar, alcohol, oil"
+        ]
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Major Electrolyte per Body Compartment",
+      "columns": [
+        {
+          "heading": "Extracellular Fluid (ECF)",
+          "points": [
+            "Anions: Chloride Cl⁻ (most abundant), Bicarbonate HCO₃⁻",
+            "Cations: Sodium Na⁺ (most abundant), Calcium Ca⁺⁺, Magnesium Mg⁺⁺",
+            "Note: Sodium chloride for burn patients (equal proportions)"
+          ]
+        },
+        {
+          "heading": "Intracellular Fluid (ICF)",
+          "points": [
+            "Anions: Phosphorus/Phosphate HPO₄²⁻ (most abundant), Sulfates SO₄²⁻, Proteins",
+            "Cations: Potassium K⁺ (most abundant), Magnesium Mg⁺⁺"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "viz-compartments",
+      "title": "Body Fluid Compartment Distribution"
+    },
+    {
+      "type": "table",
+      "title": "Cation Distribution (mEq/L approx.)",
+      "headers": [
+        "Cation",
+        "Plasma",
+        "Interstitial",
+        "ICF"
+      ],
+      "rows": [
+        [
+          "Sodium (Na⁺)",
+          "142",
+          "146",
+          "15"
+        ],
+        [
+          "Potassium (K⁺)",
+          "5",
+          "5",
+          "150"
+        ],
+        [
+          "Calcium (Ca⁺⁺)",
+          "5",
+          "3",
+          "2"
+        ],
+        [
+          "Magnesium (Mg⁺⁺)",
+          "2",
+          "1",
+          "27"
+        ],
+        [
+          "Total",
+          "154",
+          "—",
+          "—"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Anion Distribution (mEq/L approx.)",
+      "headers": [
+        "Anion",
+        "Plasma",
+        "Interstitial",
+        "ICF"
+      ],
+      "rows": [
+        [
+          "Chloride (Cl⁻)",
+          "102",
+          "114*",
+          "1"
+        ],
+        [
+          "Bicarbonate (HCO₃⁻)",
+          "27",
+          "30",
+          "10"
+        ],
+        [
+          "Phosphate (HPO₄²⁻)",
+          "2",
+          "2",
+          "100"
+        ],
+        [
+          "Sulfate (SO₄²⁻)",
+          "1",
+          "1",
+          "20"
+        ],
+        [
+          "Organic acid",
+          "5",
+          "8",
+          "0"
+        ],
+        [
+          "Proteinate (Prot⁻)",
+          "16",
+          "1",
+          "73"
+        ]
+      ],
+      "note": "*PDF lists interstitial Cl as 14 in one place — clinically interstitial Cl is closer to plasma. Use lecture table as given for exams."
+    },
+    {
+      "type": "electrolyte-grid",
+      "title": "Common Electrolytes — Function & Sources",
+      "items": [
+        {
+          "name": "Sodium (Na⁺)",
+          "ecf": "134–145 mEq/L",
+          "icf": "15–20 mEq/L",
+          "functions": [
+            "Regulates fluid volume within ECF",
+            "Regulates vascular osmotic pressure",
+            "Controls water distribution ECF↔ICF",
+            "Nerve impulse conduction",
+            "Neuromuscular excitability"
+          ],
+          "sources": [
+            "Table salt",
+            "Cheese",
+            "Milk",
+            "Processed meat",
+            "Poultry",
+            "Shellfish",
+            "Fish",
+            "Eggs",
+            "Ham/bacon"
+          ]
+        },
+        {
+          "name": "Potassium (K⁺)",
+          "ecf": "3.5–5 mEq/L",
+          "icf": "150–155 mEq/L",
+          "functions": [
+            "Regulates osmolality of ICF",
+            "Transmission of nerve impulses",
+            "Skeletal & smooth muscle contraction",
+            "Acid–base balance via H⁺ exchange"
+          ],
+          "sources": [
+            "Bananas",
+            "Oranges",
+            "Dried fruits",
+            "Vegetables",
+            "Meats",
+            "Nuts"
+          ]
+        },
+        {
+          "name": "Calcium (Ca⁺)",
+          "ecf": "8.5–10 mEq/L",
+          "icf": "1–2 mEq/L",
+          "functions": [
+            "Strength of bones & teeth",
+            "Cell membrane thickness/strength",
+            "Nerve impulse transmission",
+            "Neuromuscular excitability",
+            "Blood coagulation",
+            "Enzyme & hormone activation"
+          ],
+          "sources": [
+            "Dairy",
+            "Sardines",
+            "Whole grains",
+            "Green leafy vegetables"
+          ]
+        },
+        {
+          "name": "Magnesium (Mg⁺)",
+          "ecf": "1.3–2.1 mEq/L",
+          "icf": "27–29 mEq/L",
+          "functions": [
+            "Activates enzyme systems (Vit B, K, Ca, protein)",
+            "Regulates serum Ca, P, K",
+            "Promotes neuromuscular activity"
+          ],
+          "sources": [
+            "Green leafy vegetables",
+            "Grains",
+            "Fish",
+            "Nuts"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Serum Component & Normal Values",
+      "headers": [
+        "Component",
+        "Conventional",
+        "SI"
+      ],
+      "rows": [
+        [
+          "Sodium (Na⁺)",
+          "135–145 mEq/L",
+          "135–145 mmol/L"
+        ],
+        [
+          "Chloride (Cl⁻)",
+          "98–106 mEq/L",
+          "98–106 mmol/L"
+        ],
+        [
+          "Bicarbonate (HCO₃⁻)",
+          "22–26 mEq/L",
+          "22–26 mmol/L"
+        ],
+        [
+          "Calcium (Ca⁺)",
+          "8.5–10.0 mEq/L",
+          "2.1–2.6 mmol/L"
+        ],
+        [
+          "Potassium (K⁺)",
+          "3.5–5.0 mEq/L",
+          "3.5–5.0 mmol/L"
+        ],
+        [
+          "Phosphate / Inorganic P",
+          "1.7–2.6 mEq/L (2.5–4.5 mg/dL)",
+          "0.8–1.5 mmol/L"
+        ],
+        [
+          "Magnesium (Mg⁺)",
+          "1.6–2.6 mg/dL (1.3–2.1 mEq/L)",
+          "0.8–1.3 mmol/L"
+        ],
+        [
+          "Serum Osmolality",
+          "275–295 mOsm/kg",
+          "275–295 mmol/L"
+        ]
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Body Fluid Compartments",
+      "items": [
+        {
+          "term": "Total Body Water",
+          "def": "~60% of body weight of an average adult. 1 L fluid ≈ 2.2 lb (1 kg)."
+        },
+        {
+          "term": "ICF (40%)",
+          "def": "Within cells; 2/3 of body water; medium for metabolic processes. Rich in K⁺, Mg⁺⁺, phosphates, proteins."
+        },
+        {
+          "term": "ECF (20%)",
+          "def": "Outside cells; rich in Na⁺, Cl⁻, HCO₃⁻."
+        },
+        {
+          "term": "Interstitial (15%)",
+          "def": "Spaces between most cells; includes lymph; immediate microenvironment for ion/protein/nutrient movement."
+        },
+        {
+          "term": "Intravascular (5%)",
+          "def": "Plasma within arteries, veins, capillaries."
+        },
+        {
+          "term": "Transcellular (~1%)",
+          "def": "Urine, digestive secretions, perspiration, CSF, pleural, synovial, intraocular, gonadal, pericardial fluids. Significant daily gains/losses usually do not occur here."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Most abundant ECF cation?",
+      "a": "Sodium (Na⁺)"
+    },
+    {
+      "q": "Most abundant ICF cation?",
+      "a": "Potassium (K⁺)"
+    },
+    {
+      "q": "Most abundant ECF anion?",
+      "a": "Chloride (Cl⁻)"
+    },
+    {
+      "q": "Most abundant ICF anion?",
+      "a": "Phosphate (HPO₄²⁻)"
+    },
+    {
+      "q": "Normal Na⁺?",
+      "a": "135–145 mEq/L"
+    },
+    {
+      "q": "Normal K⁺?",
+      "a": "3.5–5.0 mEq/L"
+    },
+    {
+      "q": "Normal serum osmolality?",
+      "a": "275–295 mOsm/kg"
+    },
+    {
+      "q": "ICF vs ECF % of body weight?",
+      "a": "ICF 40%, ECF 20% (of ~60% TBW)"
+    }
+  ]
+}

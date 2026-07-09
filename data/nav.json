@@ -1,0 +1,97 @@
+{
+  "course": "NCM 212 — Fluids & Electrolytes",
+  "subtitle": "Midterms & Finals Reviewer · Lectures 1–9 · A.Y. 2022–2023",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": "Foundational Concepts",
+      "icon": "cell",
+      "file": "01-foundations.json",
+      "pages": "1–4"
+    },
+    {
+      "id": "electrolytes",
+      "title": "Electrolytes & Compartments",
+      "icon": "ions",
+      "file": "02-electrolytes.json",
+      "pages": "5–8"
+    },
+    {
+      "id": "transport",
+      "title": "Active & Passive Transport",
+      "icon": "pump",
+      "file": "03-transport.json",
+      "pages": "8–10"
+    },
+    {
+      "id": "regulation",
+      "title": "Fluid Regulation & Shifting",
+      "icon": "raas",
+      "file": "04-regulation.json",
+      "pages": "11–13"
+    },
+    {
+      "id": "imbalances",
+      "title": "Fluid Volume Imbalances",
+      "icon": "scale",
+      "file": "05-imbalances.json",
+      "pages": "13–19"
+    },
+    {
+      "id": "iv-therapy",
+      "title": "IV Therapy & Solutions",
+      "icon": "iv",
+      "file": "06-iv-therapy.json",
+      "pages": "14–23"
+    },
+    {
+      "id": "sodium",
+      "title": "Sodium Imbalances",
+      "icon": "na",
+      "file": "07-sodium.json",
+      "pages": "24–25"
+    },
+    {
+      "id": "potassium",
+      "title": "Potassium Imbalances",
+      "icon": "k",
+      "file": "08-potassium.json",
+      "pages": "26–27"
+    },
+    {
+      "id": "calcium",
+      "title": "Calcium Imbalances",
+      "icon": "ca",
+      "file": "09-calcium.json",
+      "pages": "28–31"
+    },
+    {
+      "id": "mag-phos",
+      "title": "Magnesium & Phosphorus",
+      "icon": "mg",
+      "file": "10-mag-phos.json",
+      "pages": "32–35"
+    },
+    {
+      "id": "burns",
+      "title": "Burns & Fluid Resuscitation",
+      "icon": "burn",
+      "file": "11-burns.json",
+      "pages": "36–40"
+    },
+    {
+      "id": "acid-base",
+      "title": "Acid–Base Balance",
+      "icon": "ph",
+      "file": "12-acid-base.json",
+      "pages": "41–47"
+    },
+    {
+      "id": "renal",
+      "title": "Renal & Urinary Disorders",
+      "icon": "kidney",
+      "file": "13-renal.json",
+      "pages": "48–55"
+    }
+  ]
+}

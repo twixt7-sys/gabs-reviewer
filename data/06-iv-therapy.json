@@ -1,0 +1,477 @@
+{
+  "id": "iv-therapy",
+  "title": "IV Therapy & Solutions",
+  "subtitle": "Complications · Tonicity · Solutions · Cannulas · Vein Selection",
+  "objectives": [
+    "Identify local and systemic IV complications and management",
+    "Classify crystalloids by tonicity and purpose",
+    "Select appropriate IV solutions and cannula gauges",
+    "Apply vein selection considerations"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "IV Therapy",
+      "body": "Administration of fluids via catheter/needle into bloodstream. Effect within seconds to 15–30 minutes. Indications: life-sustaining fluids/electrolytes/nutrition (TPN), rapid meds in emergencies, hemorrhage/anemia (BT; O-neg initially), NPO/GI issues (e.g., Kabiven)."
+    },
+    {
+      "type": "cards",
+      "title": "Types of Infusions",
+      "items": [
+        {
+          "term": "Continuous",
+          "def": "Prescribed rate for set time; discontinue when ordered."
+        },
+        {
+          "term": "Intermittent",
+          "def": "Capped off; used periodically. Check backflow before giving."
+        },
+        {
+          "term": "Bolus",
+          "def": "Rapid to bloodstream. Check if med must be slow (e.g., calcium gluconate)."
+        },
+        {
+          "term": "Piggyback / secondary",
+          "def": "e.g., antibiotic ~30 min. Side drip OK with PNSS; don't side drip D5W if BT — change mainline to PNSS."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Methods of Infusion",
+      "columns": [
+        {
+          "heading": "Gravity Drip",
+          "points": [
+            "IV stand ~3 ft above",
+            "Lower position → higher drip",
+            "Flow affected by position (fold → arm board), height, catheter patency"
+          ]
+        },
+        {
+          "heading": "Electronic (Infusion Pump)",
+          "points": [
+            "Alarms for occlusion/bubbles",
+            "Orient patient/guardian to avoid unnecessary movement"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Colloids vs Crystalloids",
+      "columns": [
+        {
+          "heading": "Colloids",
+          "points": [
+            "Large particles cannot cross membrane",
+            "Pull interstitial → intravascular",
+            "Expand circulatory volume",
+            "After isotonic for bleeding/OR hypovolemic shock prevention",
+            "Synthetic (Gelofusine) or natural (plasma)"
+          ]
+        },
+        {
+          "heading": "Crystalloids",
+          "points": [
+            "Isotonic / hypotonic / hypertonic",
+            "Fluid shifts by osmosis",
+            "Primary content: electrolytes (lack large proteins)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Tonicity matching reminder",
+      "body": "Isotonic FVD → isotonic. Hypertonic FVD → hypotonic. Hypotonic FVD → hypertonic."
+    },
+    {
+      "type": "viz-tonicity",
+      "title": "Cell Response to Tonicity"
+    },
+    {
+      "type": "cards",
+      "title": "Isotonic Solutions",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "Same concentration as plasma. Examples: NS, plain LR. Watch for fluid overload (distended neck veins, nasal flaring, DOB). Discontinue, notify MD, document time."
+        },
+        {
+          "term": "LR caution",
+          "def": "Do NOT give in severe liver disease (can't convert lactate → bicarb → acidosis). Not if pH reaches 7.5. Prefer NS if liver problem. Monitor K and cardiac rhythm with LR."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypertonic Solutions",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "More solutes; tonicity often > ~350 mEq/L. Examples: D5NS, D5LR (often when NPO)."
+        },
+        {
+          "term": "Monitor",
+          "def": "Inflammation/infiltration (cells shrink, vein basement membrane exposed); Na levels; circulatory overload (esp. DKA, impaired kidney)."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypotonic Solutions",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "Fewer solutes. Examples: 0.45%, 0.25%, D5W (physiologically hypotonic). Cells swell/may burst."
+        },
+        {
+          "term": "Contraindications",
+          "def": "↑ ICP risk (trauma, neurosurgery, stroke) — use isotonic LR instead. Burns (third-space shifting risk)."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Common IV Solutions",
+      "headers": [
+        "Solution",
+        "Tonicity / Osm",
+        "Key Points"
+      ],
+      "rows": [
+        [
+          "0.9% NS",
+          "Isotonic ~308 mOsm",
+          "↑ plasma volume; Na replacement (burns/trauma); check Na first in burns; alternate with LR if ↑ Na"
+        ],
+        [
+          "Lactated Ringer's",
+          "Isotonic ~275",
+          "Electrolytes + buffer; surgery/neurosurgery; avoid liver failure; caution renal/HF"
+        ],
+        [
+          "Normosol-R",
+          "Isotonic ~295; pH 7.4",
+          "Na, Cl, Ca, K, Mg; common OR/PACU (PH)"
+        ],
+        [
+          "D5W",
+          "Isotonic in bag → hypotonic in body ~260",
+          "Raises fluid volume; med diluent (e.g., tramadol); NOT for resuscitation (hyperglycemia)"
+        ],
+        [
+          "D5 ½ NS",
+          "Hypertonic ~406",
+          "Post-op use"
+        ],
+        [
+          "D5NS",
+          "Hypertonic ~560",
+          "Na replacement (diarrhea, N/V); watch FVE"
+        ],
+        [
+          "D5LR",
+          "Hypertonic ~575",
+          "LR + ~180 cal/L; avoid kidney problems / lactic acidosis"
+        ],
+        [
+          "0.45% NaCl",
+          "Hypotonic ~154",
+          "Raises total fluid volume"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Electrolytes Lost",
+      "headers": [
+        "Condition",
+        "Losses / Risks"
+      ],
+      "rows": [
+        [
+          "Vomiting",
+          "Na, K, Cl, HCO₃ → hyponatremia, hypokalemia, hypochloremia"
+        ],
+        [
+          "Diarrhea",
+          "Na⁺, K⁺, Mg⁺, Cl⁻; vascular collapse may occur"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "IVF by Purpose",
+      "items": [
+        "Hydration — replace water loss",
+        "Nutritional — vomiting, post-op GI",
+        "Maintenance — electrolyte losses",
+        "Volume expander — ↑ osmotic pressure for circulatory volume (hemorrhage); colloids while awaiting BT"
+      ]
+    },
+    {
+      "type": "complication-grid",
+      "title": "Local Complications of Peripheral IV",
+      "items": [
+        {
+          "name": "Hematoma",
+          "sx": [
+            "Ecchymoses",
+            "Swelling"
+          ],
+          "mgmt": [
+            "Remove catheter",
+            "Apply pressure",
+            "Elevate extremity"
+          ]
+        },
+        {
+          "name": "Thrombosis",
+          "sx": [
+            "Slow infusion",
+            "Fever/malaise",
+            "Hard to flush"
+          ],
+          "mgmt": [
+            "Discontinue",
+            "Cold compress",
+            "Assess circulation"
+          ]
+        },
+        {
+          "name": "Phlebitis",
+          "sx": [
+            "Redness",
+            "Warmth",
+            "Swelling",
+            "Pain",
+            "Palpable cord",
+            "Sluggish rate"
+          ],
+          "mgmt": [
+            "Discontinue",
+            "Cold then warm",
+            "MD if severe"
+          ]
+        },
+        {
+          "name": "Infiltration / Extravasation",
+          "sx": [
+            "Cool skin",
+            "Taut skin",
+            "Edema",
+            "No backflow",
+            "Slow rate"
+          ],
+          "mgmt": [
+            "Discontinue",
+            "Cold compress",
+            "Elevate"
+          ]
+        },
+        {
+          "name": "Local infection",
+          "sx": [
+            "Redness/swelling",
+            "Exudate",
+            "↑ WBC",
+            "↑ T lymphocytes"
+          ],
+          "mgmt": [
+            "Discontinue",
+            "Culture tip",
+            "Sterile dressing",
+            "Antibiotics if ordered"
+          ]
+        },
+        {
+          "name": "Venous spasm",
+          "sx": [
+            "Sharp pain",
+            "Slow infusion"
+          ],
+          "mgmt": [
+            "Warm compress",
+            "Restart opposite side"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complication-grid",
+      "title": "Systemic Complications",
+      "items": [
+        {
+          "name": "Septicemia",
+          "sx": [
+            "Fluctuating temp",
+            "Sweating",
+            "N/V/diarrhea",
+            "Abd pain",
+            "Hypotension"
+          ],
+          "mgmt": [
+            "New IV system bottle→needle",
+            "C/S before antibiotics",
+            "Close monitoring"
+          ]
+        },
+        {
+          "name": "Fluid overload",
+          "sx": [
+            "Weight gain",
+            "Puffy lids",
+            "Edema",
+            "HTN",
+            "I&O changes",
+            "SOB",
+            "Crackles",
+            "Distended neck veins"
+          ],
+          "mgmt": [
+            "↓/close rate",
+            "High Fowler's",
+            "Keep warm",
+            "VS",
+            "O₂",
+            "Microdrip/controller"
+          ]
+        },
+        {
+          "name": "Air embolism",
+          "sx": [
+            "Lightheaded",
+            "Dyspnea",
+            "Cyanosis",
+            "Tachypnea",
+            "Wheeze",
+            "Cough",
+            "Chest pain",
+            "Hypotension"
+          ],
+          "mgmt": [
+            "Call for help",
+            "Trendelenburg",
+            "O₂",
+            "VS/SpO₂",
+            "Intubation assist"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Vein Selection Considerations",
+      "items": [
+        "Age: peds difficult; elderly — loose/no tight tourniquet (burst/'dancing' veins)",
+        "Sites: burn on R → use L; AVF planned/created → opposite arm; mastectomy → unaffected side",
+        "Catheter size; purpose (BT needs larger gauge — adult 18 or 20)",
+        "Osmolarity (concentrated → larger veins); volume/rate/length; mobility (non-dominant; kids often foot + splint)",
+        "Max 2–3 attempts then ask colleague; start distal → proximal; change ideally ≤ 72 hrs; avoid BP/venipuncture on affected arms"
+      ]
+    },
+    {
+      "type": "viz-gauges",
+      "title": "IV Cannula Gauge Color Chart"
+    },
+    {
+      "type": "table",
+      "title": "IV Cannula Gauges",
+      "headers": [
+        "Gauge",
+        "Color",
+        "Diameter",
+        "Length",
+        "Flow",
+        "Uses"
+      ],
+      "rows": [
+        [
+          "G-14",
+          "Orange",
+          "2.1 mm",
+          "45 mm",
+          "240 mL/min",
+          "Trauma, rapid BT, surgery"
+        ],
+        [
+          "G-16",
+          "Gray",
+          "1.8 mm",
+          "45 mm",
+          "180 mL/min",
+          "Rapid fluid/BT, trauma"
+        ],
+        [
+          "G-18",
+          "Green",
+          "1.3 mm",
+          "32 mm",
+          "90 mL/min",
+          "Rapid fluid/BT (ideal), trauma"
+        ],
+        [
+          "G-20",
+          "Pink",
+          "1.1 mm",
+          "32 mm",
+          "60 mL/min",
+          "Most infusions, routine BT"
+        ],
+        [
+          "G-22",
+          "Blue",
+          "0.9 mm",
+          "25 mm",
+          "36 mL/min",
+          "Neonate/pedia/elderly; slow BT"
+        ],
+        [
+          "G-24",
+          "Yellow",
+          "0.7 mm",
+          "19 mm",
+          "20 mL/min",
+          "Neonate/pedia/elderly; pedia BT; gluta"
+        ],
+        [
+          "G-26",
+          "Purple",
+          "0.6 mm",
+          "19 mm",
+          "13 mL/min",
+          "Pedia/neonate (preterm)"
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Air embolism position?",
+      "a": "Trendelenburg"
+    },
+    {
+      "q": "D5W in the body is?",
+      "a": "Physiologically hypotonic"
+    },
+    {
+      "q": "Ideal adult BT gauge?",
+      "a": "G-18 (green)"
+    },
+    {
+      "q": "G-20 color?",
+      "a": "Pink"
+    },
+    {
+      "q": "LR contraindicated in?",
+      "a": "Severe liver disease"
+    },
+    {
+      "q": "Hypotonic contraindicated in?",
+      "a": "↑ ICP, burns"
+    }
+  ]
+}

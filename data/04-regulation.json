@@ -1,0 +1,137 @@
+{
+  "id": "regulation",
+  "title": "Fluid Regulation & Shifting",
+  "subtitle": "Thirst · Kidneys · RAAS · ADH · ANP · Edema",
+  "objectives": [
+    "List primary fluid regulators and their roles",
+    "Trace the RAAS cascade and effects",
+    "Compare ADH, ANP, cortisol, and PTH actions",
+    "Explain four major causes of edema and plasma↔interstitial shifts"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Fluid Regulation Principle",
+      "body": "Intake should equal output. Regulators respond to deficit or overload and affect volume, distribution, and composition of body fluids. High-risk for dehydration: babies, elderly, coma patients. Independent nursing: pat water on dry lips. Manifestation of ↓ water volume: urine output < 30 mL/hr (reabsorption)."
+    },
+    {
+      "type": "cards",
+      "title": "Primary Regulators",
+      "items": [
+        {
+          "term": "1. Thirst",
+          "def": "Maintains fluid balance. Stimulated by hypothalamus."
+        },
+        {
+          "term": "2. Kidneys",
+          "def": "Regulate fluid volume and electrolyte balance. Major functions: (a) regulate ECF volume & osmolality by selective retention/excretion; (b) regulate ECF electrolytes; (c) regulate pH by retaining H⁺; (d) excrete metabolic waste/toxins. ↑ creatinine, phosphorus, serum K → possible cardiac concern (K manages smooth muscle contractility)."
+        },
+        {
+          "term": "3. Respiratory system",
+          "def": "Excretes moisture; plays role in acid–base balance; regulates CO₂ excretion (esp. respiratory acidosis)."
+        },
+        {
+          "term": "4. RAAS",
+          "def": "Maintains intravascular fluid balance and blood pressure."
+        },
+        {
+          "term": "5. ADH (Vasopressin)",
+          "def": "Promotes water reabsorption in deficit states."
+        },
+        {
+          "term": "6. ANP",
+          "def": "Released by atrial muscle cells in fluid overload. Affects CV, renal, GI, neuro, endocrine. Opposes renin; blocks Na-retaining effect of aldosterone; promotes Na wasting & ↑ UO in FVE."
+        },
+        {
+          "term": "7. Cortisol",
+          "def": "↑ GFR, ↑ renal plasma flow, ↑ phosphate excretion, ↑ Na and water retention."
+        },
+        {
+          "term": "8. PTH",
+          "def": "Most important endocrine regulator of Ca and phosphorus in ECF. Acts mainly on bones and kidneys."
+        }
+      ]
+    },
+    {
+      "type": "viz-raas",
+      "title": "RAAS Cascade Visualization"
+    },
+    {
+      "type": "numbered",
+      "title": "RAAS Example (FVD / Hemorrhage)",
+      "items": [
+        "↓ blood flow and ↓ BP",
+        "Renin released from juxtaglomerular cells of kidney",
+        "Renin + angiotensinogen (plasma protein) → Angiotensin I",
+        "Travels to lungs → ACE converts to Angiotensin II",
+        "Angiotensin II = potent vasoconstrictor (↑ BP)",
+        "Also stimulates thirst and adrenal cortex → aldosterone",
+        "Manifestations: ↑ BP, ↓ urine output, ↑ water intake"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Fluid Shifting",
+      "columns": [
+        {
+          "heading": "A. Plasma → Interstitial (Edema)",
+          "points": [
+            "Shown in extremities and head; localized or generalized (anasarca)",
+            "Pitting: pressure returns slowly (2–3 sec)",
+            "Non-pitting: returns immediately"
+          ]
+        },
+        {
+          "heading": "B. Interstitial → Plasma",
+          "points": [
+            "Edema fluid moves back to circulation",
+            "Occurs with excess hypertonic infusion",
+            "Osmosis: fluid moves toward higher solute"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbered",
+      "title": "Four Major Causes of Edematous State",
+      "items": [
+        "Decreased colloid osmotic pressure in capillary — e.g., burn shock (1st 24 hrs: intravascular → interstitial → hypovolemia; needs fluid resuscitation); liver failure; low serum albumin",
+        "Increased capillary hydrostatic pressure — e.g., CHF",
+        "Increased capillary permeability — e.g., burn, allergic reaction (capillary leak → swelling)",
+        "Lymphatic obstruction or ↑ interstitial colloid osmotic pressure — e.g., removal of lymph structures"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Edema Management",
+      "items": [
+        "Diuretic therapy (e.g., furosemide/Acro cemide, spironolactone)",
+        "Elevate affected extremity → ↑ venous return",
+        "Wear elastic support stockings in the morning",
+        "Low albumin: albumin IV (colloid; store fridge 2–8°C for efficacy)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Where is thirst stimulated?",
+      "a": "Hypothalamus"
+    },
+    {
+      "q": "What converts Ang I → Ang II?",
+      "a": "ACE in the lungs"
+    },
+    {
+      "q": "ANP response to FVE?",
+      "a": "Na wasting, ↑ urine output; opposes renin/aldosterone"
+    },
+    {
+      "q": "Oliguria threshold mentioned?",
+      "a": "< 30 mL/hr"
+    },
+    {
+      "q": "Burn shock fluid shift (1st 24h)?",
+      "a": "Intravascular → interstitial (hypovolemia)"
+    }
+  ]
+}

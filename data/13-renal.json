@@ -1,0 +1,315 @@
+{
+  "id": "renal",
+  "title": "Renal & Urinary Disorders",
+  "subtitle": "Diagnostics · UTI · Stones · Neurogenic Bladder",
+  "objectives": [
+    "Perform/interpret renal excretory studies and nursing responsibilities",
+    "Differentiate urethritis, cystitis, pyelonephritis care",
+    "Manage renal calculi (acute → prevention) and neurogenic bladder types"
+  ],
+  "blocks": [
+    {
+      "type": "cards",
+      "title": "Renal Excretory Studies",
+      "items": [
+        {
+          "term": "Urinalysis",
+          "def": "Color, pH, SG, glucose, protein, ketones, hematuria; UTI screen. Cleanse perineum front→back; males retract foreskin; analyze within 1 hour. 24-hr: discard first void, collect all subsequent."
+        },
+        {
+          "term": "Catheter sample",
+          "def": "Kink tubing 2/3 for 30 min; 10–20 mL syringe + 25G 5/8; disinfect; insert bevel 15°; aspirate; release kink."
+        },
+        {
+          "term": "KUB X-ray",
+          "def": "Size/number of kidneys; tumors/malformations; no special prep."
+        },
+        {
+          "term": "IVP",
+          "def": "Radiopaque dye visualization. Nursing: iodine sensitivity, enema, NPO 8h, push fluids after."
+        },
+        {
+          "term": "Ultrasound KUB",
+          "def": "Supine; NPO usually not required; bring 1–2 L water; cleanse gel after."
+        },
+        {
+          "term": "Cystoscopy",
+          "def": "Visualize bladder; can remove tumors/stones. Consent, sedative, NPO (general) or light breakfast (local), lithotomy. Post: analgesic/sitz, I&O/temp; hematuria 24–48h expected; force fluids."
+        },
+        {
+          "term": "Renal biopsy",
+          "def": "Open vs closed aspiration. Consent, NPO after midnight, Hgb/coags; prone + pillow under abdomen; pressure 20 min. Post: flat bedrest 24h; watch hemorrhage; avoid strain; fluids; hematuria should cease ~24h."
+        },
+        {
+          "term": "BUN/Creatinine/Hgb",
+          "def": "NPO not required; avoid red meat day before creatinine."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Key Renal Terms",
+      "headers": [
+        "Term",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "Aldosterone",
+          "Adrenal cortex hormone → kidney reabsorbs Na"
+        ],
+        [
+          "ADH / Vasopressin",
+          "Posterior pituitary → kidney reabsorbs water"
+        ],
+        [
+          "Anuria",
+          "< 50 mL urine / 24h"
+        ],
+        [
+          "Oliguria",
+          "< 0.5 mL/kg/hr"
+        ],
+        [
+          "Dysuria",
+          "Painful/difficult urination"
+        ],
+        [
+          "GFR",
+          "Plasma filtered through glomeruli per unit time"
+        ],
+        [
+          "Nephron",
+          "Structural/functional unit of kidney"
+        ],
+        [
+          "Specific gravity",
+          "Degree of urine concentration"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Urine Color & Possible Causes",
+      "headers": [
+        "Color",
+        "Possible Causes"
+      ],
+      "rows": [
+        [
+          "Colorless–pale yellow",
+          "Diuretics, alcohol, DI, glycosuria, excess fluids, kidney disease"
+        ],
+        [
+          "Yellow–milky white",
+          "Pyuria, infection, vaginal cream"
+        ],
+        [
+          "Bright yellow",
+          "Multivitamins"
+        ],
+        [
+          "Pink–red",
+          "Blood/Hb, menses, surgery, beets/blackberries, phenytoin/rifampin/etc."
+        ],
+        [
+          "Blue–blue green",
+          "Dyes, methylene blue, Pseudomonas, amitriptyline/triamterene"
+        ],
+        [
+          "Orange–amber",
+          "Dehydration, fever, bile/bilirubin/carotene, phenazopyridine, nitrofurantoin"
+        ],
+        [
+          "Brown–black",
+          "Old RBCs, urobilinogen, bilirubin, melanin, concentrated urine, metronidazole/iron/etc."
+        ]
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Infectious Disorders",
+      "items": [
+        {
+          "term": "Urethritis",
+          "def": "Urethral inflammation. Causes: E. coli, chlamydia, trichomonas, HSV, gonorrhea; trauma (cystoscopy/rigid catheter); chemicals (deodorants, spermicides, bubble baths). S/Sx: dysuria, frequency, urgency, spasms, discharge. Tx: antimicrobials. Nursing: sitz; wipe front→back; void before/after sex; no bubble baths/sprays; clean under foreskin; void after swimming."
+        },
+        {
+          "term": "Cystitis",
+          "def": "Bladder infection. Medical tx per protocol; nursing: complete antibiotics, fluids, hygiene, symptom relief."
+        },
+        {
+          "term": "Pyelonephritis",
+          "def": "Kidney infection — systemic S/Sx possible. Fluids ≥ 8 glasses/day; complete abx; limit activity; protein/salt restriction if ordered."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Selected Urinary Medications",
+      "headers": [
+        "Class",
+        "Examples",
+        "Use"
+      ],
+      "rows": [
+        [
+          "Fluoroquinolone",
+          "Levofloxacin",
+          "Uncomplicated UTI; pyelo"
+        ],
+        [
+          "Penicillin",
+          "Ampicillin, Amoxicillin",
+          "UTI (E. coli resistance limits alone use); pyelo"
+        ],
+        [
+          "TMP-SMX",
+          "Co-trimoxazole (Bactrim/Septra)",
+          "UTI; pyelo"
+        ],
+        [
+          "Urinary analgesic",
+          "Phenazopyridine (Pyridium)",
+          "Burning/pain relief (may orange urine)"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Strategies Promoting Continence",
+      "items": [
+        "Timed voiding / habit training",
+        "Pelvic floor exercises as appropriate",
+        "Adequate but timed fluid intake; reduce bladder irritants",
+        "Easy toilet access; treat constipation/UTI"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Renal Calculi",
+      "items": [
+        {
+          "term": "Composition",
+          "def": "Often Ca phosphate/oxalate; uric acid if high uric acid; struvite (Mg ammonium phosphate). Inhibitors: citrate, Mg, nephrocalcin, etc."
+        },
+        {
+          "term": "Risk factors",
+          "def": "Concentrated urine; excess Vit D, animal protein, oxalates, Na, sucrose, Vit C, Ca antacids; family Hx; immobility/stasis; altered urine pH; lack of inhibitors."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Pain, N/V, hematuria, UTI signs."
+        },
+        {
+          "term": "Dx",
+          "def": "UA, C/S, IVP, ultrasound, CT."
+        }
+      ]
+    },
+    {
+      "type": "numbered",
+      "title": "Phases of Stone Management",
+      "items": [
+        "Acute: narcotics, antispasmodics (Buscopan, etc.), antiemetics, warm bath; Pyridium for spasms",
+        "Elimination: <4 mm ~80% pass (~31 days avg); 4–6 mm often need Rx (~60% pass); ≥8 mm ~20% pass spontaneously. ESWL if <2 cm. Strain urine with gauze.",
+        "Long-term prevention: OFI 3–4 L/day, diet, meds"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Stone Meds & Procedures",
+      "items": [
+        "K citrate — binds Ca, prevents acidic urine crystals",
+        "Thiazides — ↑ urinary Ca excretion",
+        "Allopurinol / Febuxostat — uric acid stones",
+        "Alpha blockers (tamsulosin) — relax ureter",
+        "NaHCO₃, analgesics",
+        "Nephrolithotomy, ureterolithotomy, stent, ESWL, cystoscopy, PCNL",
+        "ESWL complications: colic, incomplete fragments, ureteral block; bruising/hematoma, urosepsis"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Dietary Management by Stone Type",
+      "headers": [
+        "Approach",
+        "Guidance"
+      ],
+      "rows": [
+        [
+          "Acid ash (acidify)",
+          "Ca stones: cranberry/prune, meat, egg, poultry, fish, grapes, whole grains; limit milk/dairy"
+        ],
+        [
+          "Alkaline ash / oxalate",
+          "Milk, veggies, fruits (except prunes/cranberry/plums); avoid tea, chocolate, rhubarb, spinach"
+        ],
+        [
+          "Uric acid",
+          "Reduce purines: liver, brain, kidney, venison, shellfish, meat soups, gravies, legumes"
+        ]
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Neurogenic Bladder",
+      "columns": [
+        {
+          "heading": "Spastic",
+          "points": [
+            "Sensory/voluntary control disrupted",
+            "Frequent spontaneous detrusor contraction / involuntary emptying",
+            "CNS disruption above sacral cord",
+            "Causes: SCI (most common), stroke, MS, CNS lesions"
+          ]
+        },
+        {
+          "heading": "Flaccid",
+          "points": [
+            "Damage at sacral reflex arc / cauda equina / sacral roots",
+            "Overdistention, ineffective contraction",
+            "Causes: spinal shock 6–12 wks, myelomeningocele, diabetic neuropathy, MS, alcoholism, prolonged overdistention"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Neurogenic Bladder S/Sx & Diagnostics",
+      "items": [
+        "Overactive bladder, frequency, stress/urge incontinence, retention, underactive bladder",
+        "UA/C&S; BUN/creatinine (avoid meat); postvoid scan: PVR >50 ineffective, <50 adequate, >200 inadequate (kids >20 abnormal; elderly 50–100 may be normal)",
+        "Cystometrography: filling/detrusor function (~10 cm H₂O for 50–400 mL)",
+        "Cystoscopy for lesions",
+        "Medical management per cause: catheterization regimens, meds, surgery as indicated"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "24-hr urine first void?",
+      "a": "Discard it"
+    },
+    {
+      "q": "Anuria definition?",
+      "a": "< 50 mL / 24h"
+    },
+    {
+      "q": "Stone <4 mm pass rate?",
+      "a": "~80%"
+    },
+    {
+      "q": "ESWL size limit (lecture)?",
+      "a": "Generally < 2 cm"
+    },
+    {
+      "q": "Spastic vs flaccid level?",
+      "a": "Spastic: above sacral; Flaccid: sacral reflex arc"
+    },
+    {
+      "q": "Pyridium effect on urine?",
+      "a": "Orange color; analgesic for UTI pain"
+    }
+  ]
+}

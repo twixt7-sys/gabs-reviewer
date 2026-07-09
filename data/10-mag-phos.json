@@ -1,0 +1,171 @@
+{
+  "id": "mag-phos",
+  "title": "Magnesium & Phosphorus",
+  "subtitle": "Hypo/Hyper Mg · Hypo/Hyper PO₄ · ECG Summary",
+  "objectives": [
+    "Compare Mg and Ca neuromuscular effects",
+    "Manage MgSO₄ safely and recognize hypermagnesemia",
+    "Explain Ca–PO₄ reciprocity and phosphate disorders"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Magnesium",
+      "body": "Normal: 1.5–2.5 mEq/L (also 1.3–2.1). Functions: enzyme reactions (CHO/protein); vasodilation & cardiac irritability/contractility; neurotransmission & hormone-receptor binding; PTH production. ~1/3 serum Mg protein-bound. Excess Mg diminishes muscle excitability; deficit similar to hypocalcemia. Evaluate with albumin."
+    },
+    {
+      "type": "cards",
+      "title": "Hypomagnesemia (< 1.5 mEq/L)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Poor intake/absorption; GI loss (lower GI ~14 mEq/L Mg vs upper 1–2 — diarrhea/fistula worse); urinary loss; alcohol withdrawal (check Mg day 2–3); TPN/tube feeds without Mg."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Altered LOC, tetany, seizures; emotional lability, hallucinations; vomiting; tremors/hyperactive DTR; tachycardia; Chvostek/Trousseau."
+        },
+        {
+          "term": "Labs/ECG",
+          "def": "Low Mg (± albumin); low K & Ca; tall T, ST depression, prolonged QRS; arrhythmias; ↑ digoxin levels if on dig."
+        },
+        {
+          "term": "Management",
+          "def": "Diet (greens, nuts, legumes, seafood, whole grain, chocolate). IV/IM Mg after assessing renal function. MgSO₄ binds ionized Ca — slow drip/pump. Rapid bolus → heart block/asystole. Rate ≤ 150 mg/min or 67 mEq over 8 hrs. Keep Ca gluconate at bedside. Nursing: mental status, NM status, I&O q4h, dig toxicity watch."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hypermagnesemia (> 2.5 mEq/L)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Impaired excretion (renal dysfunction — most common); excess intake (MgSO₄, Mg antacids/laxatives, ↓ GI motility meds); soft tissue injury/necrosis."
+        },
+        {
+          "term": "S/Sx",
+          "def": "CNS depression/drowsiness; muscle weakness; ↓ RR; hypotension; diaphoresis; cardiac arrest/coma."
+        },
+        {
+          "term": "ECG",
+          "def": "Prolonged PR, widened QRS, tall T."
+        },
+        {
+          "term": "Management",
+          "def": "Correct cause; IV Ca gluconate antagonizes Mg. Nursing: VS (hypotension, shallow RR), flushed skin, DTRs, mentation. Cool room if on MgSO₄."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "ECG Changes Summary (Lecture)",
+      "headers": [
+        "Imbalance",
+        "ECG Findings"
+      ],
+      "rows": [
+        [
+          "Hypokalemia",
+          "ST depression; flat/inverted T; U wave"
+        ],
+        [
+          "Hyperkalemia",
+          "Flat P; prolonged PR; QRS widening; tall peaked T"
+        ],
+        [
+          "Hypocalcemia",
+          "Prolonged ST; prolonged QT"
+        ],
+        [
+          "Hypercalcemia",
+          "Shortened ST; widened T"
+        ],
+        [
+          "Hypomagnesemia",
+          "Tall T; ST depression"
+        ],
+        [
+          "Hypermagnesemia",
+          "Prolonged PR; QRS widening"
+        ]
+      ]
+    },
+    {
+      "type": "concept",
+      "title": "Phosphorus",
+      "body": "Normal ~1.2–3.0 mEq/L. ICF anion as phosphate. Excreted in urine. Functions: acid–base buffer; ATP for muscle/nerve/electrolyte transport; regulates 2,3-DPG (O₂ affinity in RBCs)."
+    },
+    {
+      "type": "cards",
+      "title": "Hypophosphatemia (< 1.2 mEq/L)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Respiratory alkalosis (most common — hyperventilation); malabsorption; diuretics (thiazides, loops, acetazolamide)."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Anemia/bruising; seizures/coma; constipation; muscle weakness (most common); hypoactive bowel sounds; malaise; rhabdomyolysis; osteomalacia/fracture."
+        },
+        {
+          "term": "Labs",
+          "def": "Low PO₄; ↑ CK if rhabdo; X-ray skeletal changes; ↓ Mg, ↑ Ca possible."
+        },
+        {
+          "term": "Management",
+          "def": "Treat cause; oral/IV supplements. Nursing: VS; muscle strength (hand grasp, speech); assist ADLs."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hyperphosphatemia (> 3 mEq/L)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Renal failure; hypoPTH; respiratory acidosis; ↑ tissue breakdown."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Few direct symptoms (tetany, tissue calcification); often from reciprocal ↓ Ca; skin issues."
+        },
+        {
+          "term": "Labs",
+          "def": "↑ PO₄; ↓ Ca (reciprocal)."
+        },
+        {
+          "term": "Management",
+          "def": "Treat cause; restrict dairy/beans/red meat/banana; phosphate binders (Ca acetate, Al hydroxide). Nursing: VS, I&O (notify if UO < 30 mL/hr), monitor Ca/PO₄, watch tetany."
+        }
+      ]
+    },
+    {
+      "type": "viz-ecg",
+      "title": "Full Electrolyte ECG Map",
+      "focus": "all"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "MgSO₄ too fast causes?",
+      "a": "Heart block / asystole"
+    },
+    {
+      "q": "Antagonist for hyperMg?",
+      "a": "Calcium gluconate"
+    },
+    {
+      "q": "Most common hypoPO₄ cause?",
+      "a": "Respiratory alkalosis"
+    },
+    {
+      "q": "Ca–PO₄ relationship?",
+      "a": "Reciprocal (↑ one → ↓ other)"
+    },
+    {
+      "q": "Lower GI Mg content?",
+      "a": "~14 mEq/L (higher loss in diarrhea)"
+    }
+  ]
+}

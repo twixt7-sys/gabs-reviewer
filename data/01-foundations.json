@@ -1,0 +1,281 @@
+{
+  "id": "foundations",
+  "title": "Foundational Concepts & Assessments",
+  "subtitle": "Cell · Membrane · Body Water · Fluid Gain/Loss",
+  "objectives": [
+    "Describe the cell as the basic unit and the role of the semi-permeable membrane",
+    "Explain phospholipid bilayer, proteins, and cell coat",
+    "State factors affecting total body water and its functions",
+    "Compare sensible vs insensible water loss and 24-hour I&O values",
+    "List routes of fluid loss"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Key Elements Underlying Fluid & Electrolyte Imbalance",
+      "body": "The cell membrane is the central structure that separates intracellular from extracellular compartments and controls exchange of water, nutrients, electrolytes, and waste. Understanding membrane structure and transport is the foundation for all fluid and electrolyte concepts."
+    },
+    {
+      "type": "cards",
+      "title": "The Cell",
+      "items": [
+        {
+          "term": "Cell",
+          "def": "Smallest autonomous functional unit of the body. Fetal cells are undifferentiated; with growth they differentiate into specific tissue types forming organs and systems."
+        },
+        {
+          "term": "Undifferentiated cell",
+          "def": "Cell or tissue without specialized ('mature') structures or functions. Example: an undifferentiated cell becomes a cardiac cell or a gastric cell."
+        },
+        {
+          "term": "Differentiated cell",
+          "def": "A cell that has become a specific cell type with specialized structure and function."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Cell Wall / Cell Membrane",
+      "items": [
+        {
+          "term": "Security guard / gate",
+          "def": "Accepts what enters and exits the cell. Separates intracellular from extracellular components."
+        },
+        {
+          "term": "Semi-permeable membrane",
+          "def": "Thin biological sheet that allows certain molecules to pass more easily than others — mostly from ECF to ICF. Enables energy exchange, synthesis of complex molecules, electrical events, and cell replication."
+        },
+        {
+          "term": "Diffusion",
+          "def": "Molecules tend to move from areas of high concentration to areas of low concentration."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Cell Membrane Composition",
+      "columns": [
+        {
+          "heading": "a. Phospholipids (bilayer)",
+          "points": [
+            "Arranged with one hydrophilic end and one hydrophobic end",
+            "Hydrophilic head (loving water): faces outside of membrane, retains water, adheres to neighboring cells",
+            "Hydrophobic tail (hating water): associates with other fatty groups to exclude hydrophilic groups; points inside the membrane",
+            "Sometimes called the central part of the cell membrane"
+          ]
+        },
+        {
+          "heading": "b. Proteins",
+          "points": [
+            "Second major component — most membrane functions occur here",
+            "Transport lipid-insoluble particles as carriers through the membrane",
+            "Some proteins form ion channels for electrolyte exchange",
+            "A lipoprotein is needed for lipid-insoluble particles to pass",
+            "Na+ stays in ECF; K+ stays in ICF — they do not freely cross"
+          ]
+        },
+        {
+          "heading": "c. Cell Coat",
+          "points": [
+            "Long chains of complex carbohydrates: glycoproteins, glycolipids, lectins",
+            "Forms the outside surface of the cell",
+            "Helps in cell-to-cell recognition and adhesion",
+            "Lets cells communicate location so they do not stick incorrectly"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "viz-bilayer",
+      "title": "Phospholipid Bilayer Visualization"
+    },
+    {
+      "type": "concept",
+      "title": "Body Fluid Composition",
+      "body": "Body fluid is composed of water and various dissolved substances (solutes). Water is absorbed in the gastrointestinal tract."
+    },
+    {
+      "type": "list",
+      "title": "Functions of Water",
+      "items": [
+        "Provides a medium for transport and exchange of nutrients, O₂, CO₂, and metabolic wastes to/from cells",
+        "Provides a medium for metabolic reactions within cells",
+        "Assists in regulating body temperature through evaporation of perspiration (thermoregulation)"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Factors Affecting Body Water",
+      "headers": [
+        "Factor",
+        "Values / Notes"
+      ],
+      "rows": [
+        [
+          "Age — Infant",
+          "70% – 80%"
+        ],
+        [
+          "Age — Adult",
+          "50% – 60%"
+        ],
+        [
+          "Age — Elderly",
+          "45% – 50%"
+        ],
+        [
+          "Gender — Male",
+          "~60%"
+        ],
+        [
+          "Gender — Female",
+          "~50% (greater fat:lean ratio → lower % water)"
+        ],
+        [
+          "Body fat / Obesity",
+          "Fat cells contain little water → TBW ↓ to 45–50% with obesity and aging"
+        ],
+        [
+          "Very thin person",
+          "Greater proportion of water to total body weight"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Memory tip",
+      "body": "Thin > normal > obese for body water %. Infant > adult > elderly. Males > females (muscle mass vs fat distribution)."
+    },
+    {
+      "type": "numbered",
+      "title": "8 Functions of Body Water",
+      "items": [
+        "Temperature regulation (by perspiration)",
+        "Transport of materials to/from the cells",
+        "Aqueous medium for cellular metabolism",
+        "Assist in food digestion (hydrolysis)",
+        "Act as solvent in which solutes are available for cell function",
+        "Maintain blood volume (for the body to compensate)",
+        "Medium of waste excretion (helps avoid constipation)",
+        "Cushion body parts from injury"
+      ]
+    },
+    {
+      "type": "concept",
+      "title": "Fluid Balance Rule",
+      "body": "To maintain normal fluid balance, body water intake and output should be approximately equal. Average fluid intake and output is about 2500 mL over a 24-hour period. Variations within a client may not exceed 50 mL and should always be equal. Can also estimate as 30 mL/kg (e.g., 52 kg × 30 = 1560 mL)."
+    },
+    {
+      "type": "cards",
+      "title": "Insensible Water Loss",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "Amount of body fluid lost daily that is not easily measured — from respiratory system and sweating from the skin."
+        },
+        {
+          "term": "Routes",
+          "def": "Skin, lungs, and feces."
+        },
+        {
+          "term": "Increases with",
+          "def": "Exercise (perspiration), high environmental temperatures, illnesses that ↑ RR, perspiration, or GI losses. ↑ RR → water loss via lung evaporation. Diarrhea → abnormal fluid loss."
+        }
+      ]
+    },
+    {
+      "type": "viz-io",
+      "title": "24-Hour Fluid Gain & Loss (Adult ~2500 mL)"
+    },
+    {
+      "type": "table",
+      "title": "Approximate 24-Hour Intake & Output",
+      "headers": [
+        "Intake",
+        "mL",
+        "Output",
+        "mL"
+      ],
+      "rows": [
+        [
+          "H₂O (orally)",
+          "1000",
+          "Urine",
+          "1500"
+        ],
+        [
+          "Water in food",
+          "1300",
+          "Feces",
+          "200"
+        ],
+        [
+          "Oxidation",
+          "200",
+          "Perspiration",
+          "500"
+        ],
+        [
+          "",
+          "",
+          "Respiration",
+          "300*"
+        ],
+        [
+          "Total",
+          "2500",
+          "Total",
+          "2500"
+        ]
+      ],
+      "note": "*Lecture notes also list respiration ~30 mL in one table and ~300 mL in notes — clinically, insensible respiratory loss is typically ~300–400 mL/day. Intake must equal output. Psychogenic polydipsia = excessive drinking → water intoxication / FVE."
+    },
+    {
+      "type": "list",
+      "title": "Routes of Fluid Loss",
+      "items": [
+        "A. Kidneys — most sensitive route of water/fluid loss",
+        "B. Skin",
+        "C. Lungs",
+        "D. Gastrointestinal Tract"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Urine timing tip",
+      "body": "Urinate every 2–3 hours, 5–7 times/day to help prevent UTI. Specific times: upon waking, before meals, around 7 pm, and before sleeping."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What % TBW does an infant have?",
+      "a": "70–80%"
+    },
+    {
+      "q": "Adult male vs female TBW?",
+      "a": "Male ~60%, Female ~50%"
+    },
+    {
+      "q": "Average 24-hr I&O?",
+      "a": "~2500 mL each"
+    },
+    {
+      "q": "Fluid estimate by weight?",
+      "a": "30 mL/kg IBW"
+    },
+    {
+      "q": "What faces outside in the phospholipid bilayer?",
+      "a": "Hydrophilic head"
+    },
+    {
+      "q": "Most sensitive route of fluid loss?",
+      "a": "Kidneys"
+    },
+    {
+      "q": "Insensible losses occur via?",
+      "a": "Skin, lungs, feces (not easily measured)"
+    }
+  ]
+}

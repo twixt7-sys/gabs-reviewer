@@ -1,0 +1,140 @@
+{
+  "id": "transport",
+  "title": "Active & Passive Transport",
+  "subtitle": "Na/K Pump · Endocytosis · Osmosis · Diffusion · Filtration",
+  "objectives": [
+    "Differentiate active vs passive transport",
+    "Describe the Na⁺/K⁺ pump steps (3 Na out, 2 K in)",
+    "Compare phagocytosis, pinocytosis, RME, and exocytosis",
+    "Define osmosis, osmolality, diffusion, filtration, hydrostatic pressure"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Active Transport",
+      "body": "Allows molecules to move across cell/epithelial membranes against a concentration gradient. Requires energy (ATP) and a carrier mechanism to maintain higher concentration on one side. Transports complex sugars, ions, large cells, proteins. Concentration gradient = inequality of solute concentration between two compartments."
+    },
+    {
+      "type": "split",
+      "title": "Types of Active Transport",
+      "columns": [
+        {
+          "heading": "1. Primary Active Transport",
+          "points": [
+            "Uses the initial source of energy to carry the substance"
+          ]
+        },
+        {
+          "heading": "2. Secondary Active Transport (cotransport)",
+          "points": [
+            "Harnesses energy from primary active transport as a cotransporter of a secondary substance"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "viz-nak-pump",
+      "title": "Sodium–Potassium Pump (3 Na⁺ out · 2 K⁺ in)"
+    },
+    {
+      "type": "numbered",
+      "title": "Na⁺/K⁺ Pump Process",
+      "items": [
+        "1st: Pump binds three sodium ions and a molecule of ATP",
+        "2nd: Splitting of ATP provides energy to change channel shape; Na⁺ driven through channel",
+        "3rd: Na⁺ released outside; new shape allows two K⁺ to bind",
+        "4th: Release of phosphate reverts channel; K⁺ released inside the membrane"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Endocytosis (into the cell)",
+      "items": [
+        {
+          "term": "Definition",
+          "def": "Plasma membrane surrounds the substance and transports it into the cell."
+        },
+        {
+          "term": "Phagocytosis",
+          "def": "Cellular eating — plasma membrane engulfs solid material forming a phagocytic vesicle (fluid inside)."
+        },
+        {
+          "term": "Pinocytosis",
+          "def": "Cellular drinking — membrane folds inward forming a channel; dissolved substances enter; closed channel = pinocytic vesicle."
+        },
+        {
+          "term": "Receptor-Mediated Endocytosis (RME)",
+          "def": "Also clathrin-mediated; cells absorb metabolites, hormones, proteins (and sometimes viruses) by inward budding of plasma membrane."
+        }
+      ]
+    },
+    {
+      "type": "numbered",
+      "title": "Exocytosis (out of the cell)",
+      "items": [
+        "Moves materials out of the cell",
+        "Material carried in a membranous vesicle",
+        "Vesicle migrates to the plasma membrane",
+        "Vesicle combines with the plasma membrane",
+        "Material emptied to the outside"
+      ]
+    },
+    {
+      "type": "concept",
+      "title": "Passive Transport",
+      "body": "No energy needed. Molecules move from higher to lower concentration to maintain balance/equilibrium. Waste molecules including water and CO₂ move out of the cell this way."
+    },
+    {
+      "type": "cards",
+      "title": "Kinds of Passive Transport",
+      "items": [
+        {
+          "term": "Osmosis",
+          "def": "Water moves across a selectively permeable membrane from lower solute concentration to higher solute concentration until concentrations equalize. Membrane allows water but is relatively impermeable to solutes."
+        },
+        {
+          "term": "Osmolality",
+          "def": "Concentration of a solution = number of solutes per kg of water (mOsm/kg). ECF osmolality depends chiefly on Na⁺. Estimate ≈ 2 × serum Na⁺ (~142). Glucose and urea also contribute. Normal: 280–300 mOsm/kg (uniformity) / 275–295 in serum table."
+        },
+        {
+          "term": "Diffusion — Simple",
+          "def": "Solutes move from high to low concentration without a carrier."
+        },
+        {
+          "term": "Diffusion — Facilitated",
+          "def": "Uses a carrier/channel protein but still no ATP."
+        },
+        {
+          "term": "Filtration",
+          "def": "Movement of fluid and solutes through a membrane due to hydrostatic pressure."
+        },
+        {
+          "term": "Hydrostatic Pressure",
+          "def": "Pressure exerted by fluid; drives filtration (e.g., capillary filtration)."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Na/K pump ratio?",
+      "a": "3 Na⁺ out, 2 K⁺ in per ATP"
+    },
+    {
+      "q": "Cellular eating vs drinking?",
+      "a": "Phagocytosis vs pinocytosis"
+    },
+    {
+      "q": "Osmosis direction for water?",
+      "a": "From low solute → high solute concentration"
+    },
+    {
+      "q": "Estimate serum osmolality?",
+      "a": "≈ 2 × serum sodium"
+    },
+    {
+      "q": "Does passive transport need ATP?",
+      "a": "No"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "potassium",
+  "title": "Potassium Imbalances",
+  "subtitle": "Hypokalemia · Hyperkalemia · ECG · Emergency Care",
+  "objectives": [
+    "State K normal values and cardiac urgency",
+    "Identify causes, ECG changes, and management of hypo/hyperkalemia",
+    "Apply safe IV potassium and emergency hyperkalemia protocols"
+  ],
+  "blocks": [
+    {
+      "type": "concept",
+      "title": "Potassium Overview",
+      "body": "Normal often cited 3.5–5.0 (or 3.5–5.5) mEq/L. Major ICF cation. Correct imbalances immediately — high or low can lead to cardiac arrest. Aldosterone promotes K excretion. Associated with disease, ACEIs, NSAIDs. ↑ ECF K → adrenal aldosterone → kidney ↑ K excretion. Functions: smooth/skeletal muscle contractility; cellular electrical neutrality/osmolality; neuromuscular transmission; acid–base via H⁺ relationship."
+    },
+    {
+      "type": "cards",
+      "title": "Hypokalemia (< 3.5 mEq/L)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Inadequate intake; severe GI losses; vomiting; laxatives/diuretics; ↓ bowel motility; thiazides; furosemide; corticosteroids; acid–base changes."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Skeletal muscle weakness, leg cramps, paresthesia, ↓ bowel sounds (post-abd surgery), fatigue, anorexia, orthostatic hypotension."
+        },
+        {
+          "term": "ECG",
+          "def": "Inverted/flattened T wave, prominent U wave."
+        },
+        {
+          "term": "Labs",
+          "def": "Serum K < 3.5; 24-hr urine; ECG."
+        },
+        {
+          "term": "Management",
+          "def": "Treat cause; oral (Kalium Durule) or IV KCl in NS via pump — NEVER direct IV; 40–80 mEq/day typical; diet 50–100 mEq/day (fruits, veggies, legumes). Watch digitalis toxicity (N/V, irregular rhythm). Nursing: VS, I&O, RR, serum K."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Hyperkalemia (> 5 mEq/L)",
+      "items": [
+        {
+          "term": "Causes",
+          "def": "Excess K intake; aged blood BT (esp. renal failure); fast IV K; renal insufficiency; hypoaldosteronism; Addison's; metabolic acidosis; pseudohyperkalemia (collection error)."
+        },
+        {
+          "term": "S/Sx",
+          "def": "Early: nausea, abd cramping, diarrhea. Muscle weakness → flaccid paralysis. Bradycardia, irregular pulse, ↓ CO, hypotension (esp. K ~7)."
+        },
+        {
+          "term": "ECG",
+          "def": "Narrow elevated/peaked T; shortened ST; then prolonged PR, loss of P waves; QRS widening."
+        },
+        {
+          "term": "Management",
+          "def": "Diet restriction (cranberry juice, ginger ale, jellybeans, butter). Mild: loop diuretics, Kayexalate (SPS) — watch HF. Severe: Ca gluconate IV slow (diluted; cardiac monitor); insulin + hypertonic dextrose (temporary); hemodialysis if renal failure. Nursing: apical pulse, I&O, VS."
+        }
+      ]
+    },
+    {
+      "type": "viz-ecg",
+      "title": "ECG Pattern Comparison (K / Ca / Mg)",
+      "focus": "potassium"
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Critical safety",
+      "body": "Never give potassium as direct IV push. Always dilute and use infusion pump. Hyperkalemia emergencies need cardiac monitoring."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Hypokalemia classic ECG?",
+      "a": "Flattened/inverted T + prominent U wave"
+    },
+    {
+      "q": "Hyperkalemia classic ECG?",
+      "a": "Peaked T waves; later wide QRS"
+    },
+    {
+      "q": "IV K rule?",
+      "a": "Never direct IV; use pump"
+    },
+    {
+      "q": "Emergency membrane stabilizer in hyperK?",
+      "a": "Calcium gluconate (slow IV)"
+    },
+    {
+      "q": "Temporary shift K into cells?",
+      "a": "Insulin + hypertonic dextrose"
+    }
+  ]
+}
